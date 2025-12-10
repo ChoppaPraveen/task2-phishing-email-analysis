@@ -1,0 +1,22 @@
+Subject: URGENT: Your Account Will Be Locked in 24 Hours
+From: Microsoft Support <security-alert@micr0soft-verification.com>
+
+
+Dear User,
+
+
+We have detected unusual login activity from a new device. To keep your account secure, you must verify your identity within 24 hours, or your Microsoft account will be permanently locked.
+
+
+Please click the link below to restore access:
+https://microsoft.com-security-check.com/login
+
+
+Failure to act now may result in loss of access to your emails, contacts, and cloud data.
+
+
+Attachment: Security_Report.zip
+
+
+Thank you,
+Microsoft Account Team
